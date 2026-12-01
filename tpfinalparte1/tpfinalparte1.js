@@ -27,7 +27,15 @@ function preload() {
 //Carga todas las imagenes
 function cargarImagenes() {
   for (let i = 1; i <= 18; i++) {
-    imagenes[i - 1] = loadImage("data/pantalla" + i + ".jpg");
+    let extension;
+
+    if (i == 1) {
+      extension = ".jpg";
+    } else {
+      extension = ".JPG";
+    }
+
+    imagenes[i - 1] = loadImage("data/pantalla" + i + extension);
   }
 }
 
