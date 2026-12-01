@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+  }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+      radial-gradient(
+        ellipse at center,
+        #382719 0%,
+        #21170f 48%,
+        #0b0907 100%
+      );
+    overflow-x: hidden;
+  }
+
+  canvas {
+    display: block;
+    width: min(800px, calc(100vw - 32px)) !important;
+    height: auto !important;
+    margin: auto;
+    border: 1px solid rgba(190, 151, 91, 0.45);
+    box-shadow:
+      0 0 35px rgba(0, 0, 0, 0.8),
+      0 0 70px rgba(153, 99, 44, 0.12);
+  }
+
+  @media (max-width: 600px) {
+    body {
+      padding: 15px 0;
+    }
+
+    canvas {
+      width: calc(100vw - 24px) !important;
+    }
+  }
+</style>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- PLEASE NO CHANGES BELOW THIS LINE (UNTIL I SAY SO) -->
+  <script language="javascript" type="text/javascript" src="libraries/p5.min.js"></script>
+  <script language="javascript" type="text/javascript" src="libraries/p5.sound.min.js"></script>
+  <script language="javascript" type="text/javascript" src="tpfinalparte1.js"></script>
+  <!-- OK, YOU CAN MAKE CHANGES BELOW THIS LINE AGAIN -->
+
+  <style>
+    body {
+      padding: 0;
+      margin: 10;
+      background-color: #E0D9D9
+    }
+  </style>
+</head>
+
+<body>
+</body>
+</html>

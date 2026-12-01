@@ -1,0 +1,375 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #100d0a;
+  color: #e8dfcf;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+h1, h2, h3, .navbar-brand, .footer-titulo {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+h2 {
+  font-size: 3.5rem;
+  color: #ead8b5;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #c9c0b2;
+}
+
+
+/*Menú de navegación*/
+
+.navbar {
+  background-color: rgba(10, 8, 7, 0.94);
+  border-bottom: 1px solid rgba(202, 166, 105, 0.25);
+  padding: 16px 0;
+}
+
+.navbar-brand {
+  color: #e4c99b !important;
+  font-size: 1.25rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.nav-link {
+  color: #d8cbb7 !important;
+  font-size: 0.78rem;
+  letter-spacing: 1px;
+  margin-left: 12px;
+}
+
+.nav-link:hover {
+  color: #d6ad6b !important;
+}
+
+
+/*Portada*/
+
+.portada {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background-image: linear-gradient(rgba(8, 6, 5, 0.42), rgba(8, 6, 5, 0.68)), url("img/portada.PNG");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.portada-contenido {
+  padding: 130px 20px 80px;
+  max-width: 900px;
+}
+
+.subtitulo {
+  color: #d4b783;
+  letter-spacing: 5px;
+  font-size: 0.8rem;
+  margin-bottom: 25px;
+}
+
+.portada h1 {
+  color: #f1e4cd;
+  font-size: 6rem;
+  line-height: 0.95;
+  font-weight: 500;
+  text-shadow: 0 4px 25px #000;
+}
+
+.autor {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.6rem;
+  color: #e0c69d;
+  margin: 20px 0 35px;
+}
+
+.linea-dorada {
+  width: 85px;
+  height: 1px;
+  background-color: #bd965d;
+  margin: 25px 0;
+}
+
+.flecha-bajar {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #e5c99b;
+  font-size: 2rem;
+  text-decoration: none;
+}
+
+
+/*Botones*/
+
+.btn-dorado {
+  background-color: #b58b51;
+  color: #17100a;
+  border: 1px solid #d4b47f;
+  border-radius: 0;
+  padding: 14px 30px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.btn-dorado:hover {
+  background-color: #e0c18c;
+  color: #100d0a;
+}
+
+
+/*Secciones*/
+
+.seccion {
+  padding: 110px 0;
+  background-color: #17120e;
+}
+
+.seccion-oscura {
+  background-color: #0e0c0a;
+}
+
+.encabezado-seccion {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.etiqueta {
+  color: #bd965d;
+  letter-spacing: 4px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.descripcion {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #bdb2a2;
+}
+
+.imagen-seccion {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border: 1px solid rgba(190, 151, 91, 0.35);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+
+/*Tarjetas de personajes*/
+
+.tarjeta-personaje {
+  background-color: #1b1611;
+  border: 1px solid rgba(190, 151, 91, 0.25);
+  overflow: hidden;
+}
+
+.tarjeta-personaje:hover {
+  border-color: #bd965d;
+}
+
+.tarjeta-personaje img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.contenido-personaje {
+  padding: 25px;
+}
+
+.numero-personaje {
+  color: #bd965d;
+  font-size: 0.68rem;
+  letter-spacing: 2px;
+}
+
+.contenido-personaje h3 {
+  color: #ead8b5;
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.contenido-personaje p {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+
+/*Tarjetas del proyecto*/
+
+.tarjeta-proyecto {
+  background-color: #1b1611;
+  border: 1px solid rgba(190, 151, 91, 0.25);
+  overflow: hidden;
+}
+
+.tarjeta-proyecto img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.contenido-tarjeta {
+  padding: 25px;
+}
+
+.contenido-tarjeta h3 {
+  color: #e6d1ac;
+  font-size: 2rem;
+}
+
+.contenido-tarjeta p {
+  margin-bottom: 0;
+}
+
+
+/*Pasos del proceso*/
+
+.paso {
+  background-color: #19140f;
+  border: 1px solid rgba(190, 151, 91, 0.25);
+  padding: 35px 30px;
+}
+
+.paso:hover {
+  border-color: #bd965d;
+}
+
+.paso span {
+  color: #bd965d;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+}
+
+.paso h3 {
+  color: #ead8b5;
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+
+/*Fotos del equipo*/
+
+.tarjeta-integrante {
+  background-color: #1b1611;
+  border: 1px solid rgba(190, 151, 91, 0.3);
+  text-align: center;
+  overflow: hidden;
+}
+
+.foto-integrante {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+
+.contenido-integrante {
+  padding: 25px 15px;
+}
+
+.contenido-integrante h3 {
+  color: #ead8b5;
+  font-size: 1.9rem;
+  margin-top: 10px;
+}
+
+
+/*Parte para entrar a la aventura grafica*/
+
+.acceso-aventura {
+  background-image: linear-gradient(rgba(10, 8, 6, 0.86), rgba(10, 8, 6, 0.92)), url("img/parque.PNG");
+  background-position: center;
+  background-size: cover;
+  border-top: 1px solid rgba(190, 151, 91, 0.2);
+  border-bottom: 1px solid rgba(190, 151, 91, 0.2);
+}
+
+.acceso-aventura .descripcion {
+  margin-bottom: 35px;
+}
+
+
+/*Pie de página*/
+
+footer {
+  background-color: #090807;
+  text-align: center;
+  padding: 45px 20px;
+  border-top: 1px solid rgba(190, 151, 91, 0.2);
+}
+
+.footer-titulo {
+  color: #d6b982;
+  font-size: 1.6rem;
+  letter-spacing: 3px;
+}
+
+footer span {
+  color: #a99d8c;
+  font-size: 0.85rem;
+}
+
+.creditos {
+  margin-top: 18px;
+  margin-bottom: 0;
+  color: #bd965d;
+  font-size: 0.8rem;
+}
+
+
+/*Cambios para que se vea bien en celulares*/
+
+@media (max-width: 768px) {
+
+  .navbar-brand {
+    font-size: 0.95rem;
+  }
+
+  .portada {
+    height: 85vh;
+  }
+
+  .portada h1 {
+    font-size: 3.5rem;
+  }
+
+  .seccion {
+    padding: 75px 0;
+  }
+
+  .imagen-seccion {
+    height: 300px;
+  }
+
+  .tarjeta-personaje img {
+    height: 420px;
+  }
+
+  .foto-integrante {
+    height: 320px;
+  }
+
+}

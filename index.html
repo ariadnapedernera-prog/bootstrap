@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Continuidad de los parques | Aventura gráfica</title>
+
+  <!--Acá agregamos Bootstrap-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!--Acá ponemos las tipografías-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!--Nuestro archivo de estilos-->
+  <link rel="stylesheet" href="misestilos.css">
+</head>
+
+<body>
+
+  <!--Menú de navegación-->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+
+      <a class="navbar-brand" href="#inicio">CONTINUIDAD DE LOS PARQUES</a>
+
+      <!--Botón del menú para celulares-->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#historia">La historia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#personajes">Personajes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyecto">El proyecto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aventura">Jugar</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!--Portada de la página-->
+  <header id="inicio" class="portada">
+
+    <div class="portada-contenido">
+      <p class="subtitulo">UNA EXPERIENCIA INTERACTIVA</p>
+
+      <h1>Continuidad<br>de los parques</h1>
+
+      <div class="linea-dorada mx-auto"></div>
+
+      <p class="autor">Una obra de Julio Cortázar</p>
+
+      <a href="#aventura" class="btn btn-dorado">DESCUBRIR LA AVENTURA</a>
+    </div>
+
+    <a href="#historia" class="flecha-bajar">↓</a>
+
+  </header>
+
+  <!--Información sobre la historia-->
+  <section id="historia" class="seccion">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6">
+          <img src="img/parque.PNG" class="img-fluid imagen-seccion" alt="Parque misterioso al atardecer">
+        </div>
+
+        <div class="col-lg-6">
+          <p class="etiqueta">EL UNIVERSO LITERARIO</p>
+
+          <h2>Una historia dentro de otra</h2>
+
+          <div class="linea-dorada"></div>
+
+          <p>
+            En "Continuidad de los parques", Julio Cortázar
+            construye una historia en la que los límites entre
+            la realidad y la ficción comienzan a confundirse.
+          </p>
+
+          <p>
+            A través de la lectura, el protagonista se introduce
+            en un relato que poco a poco parece acercarse a su
+            propio mundo.
+          </p>
+
+          <p>
+            Esta obra nos invita a reflexionar sobre la relación
+            entre quien lee y aquello que sucede dentro de la ficción.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--Personajes-->
+  <section id="personajes" class="seccion seccion-oscura">
+    <div class="container">
+
+      <div class="text-center encabezado-seccion">
+        <p class="etiqueta">LOS PROTAGONISTAS</p>
+        <h2>Personajes</h2>
+        <div class="linea-dorada mx-auto"></div>
+
+        <p class="descripcion">
+          Conocé a los personajes que forman parte de esta historia,
+          donde los secretos y las decisiones se entrelazan.
+        </p>
+      </div>
+
+      <div class="row g-4 mt-4">
+
+        <div class="col-md-4">
+          <div class="tarjeta-personaje h-100">
+            <img src="img/amante.PNG" alt="Retrato del amante">
+
+            <div class="contenido-personaje">
+              <span class="numero-personaje">PERSONAJE 01</span>
+              <h3>El amante</h3>
+              <p>Un hombre que forma parte del plan secreto que se desarrolla dentro del relato.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="tarjeta-personaje h-100">
+            <img src="img/marido.PNG" alt="Retrato del marido">
+
+            <div class="contenido-personaje">
+              <span class="numero-personaje">PERSONAJE 02</span>
+              <h3>El marido</h3>
+              <p>El lector que se encuentra inmerso en la novela y cuya realidad se conecta con la ficción.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="tarjeta-personaje h-100">
+            <img src="img/chica.PNG" alt="Retrato de la chica">
+
+            <div class="contenido-personaje">
+              <span class="numero-personaje">PERSONAJE 03</span>
+              <h3>La chica</h3>
+              <p>Una figura central en el encuentro y el plan que se desarrolla a lo largo del relato.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--Sobre nuestro proyecto-->
+  <section id="proyecto" class="seccion">
+    <div class="container">
+
+      <div class="text-center encabezado-seccion">
+        <p class="etiqueta">DE LA LITERATURA A LO DIGITAL</p>
+        <h2>Sobre el proyecto</h2>
+        <div class="linea-dorada mx-auto"></div>
+
+        <p class="descripcion">
+          Transformamos el universo del cuento en una aventura
+          gráfica interactiva, en la que el usuario puede recorrer
+          diferentes escenarios y tomar decisiones.
+        </p>
+      </div>
+
+      <div class="row g-4 mt-4">
+
+        <div class="col-md-6">
+          <div class="tarjeta-proyecto h-100">
+            <img src="img/escritorio.PNG" alt="Escritorio antiguo con un libro abierto">
+
+            <div class="contenido-tarjeta">
+              <h3>La lectura</h3>
+              <p>El libro y la lectura son el punto de partida de nuestra experiencia gráfica.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="tarjeta-proyecto h-100">
+            <img src="img/mansion.PNG" alt="Interior de una mansión antigua">
+
+            <div class="contenido-tarjeta">
+              <h3>La experiencia</h3>
+              <p>Creamos escenarios y situaciones que permiten al usuario involucrarse en el desarrollo de la narración.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--Cómo hicimos el trabajo-->
+  <section id="proceso" class="seccion seccion-oscura">
+    <div class="container">
+
+      <div class="text-center encabezado-seccion">
+        <p class="etiqueta">CÓMO LO REALIZAMOS</p>
+        <h2>Proceso de creación</h2>
+        <div class="linea-dorada mx-auto"></div>
+
+        <p class="descripcion">
+          Desde la lectura del cuento hasta la creación
+          de una experiencia digital interactiva.
+        </p>
+      </div>
+
+      <div class="row g-4 mt-4">
+
+        <div class="col-md-4">
+          <div class="paso h-100">
+            <span>01</span>
+            <h3>Adaptación</h3>
+            <p>Partimos del cuento de Julio Cortázar y trabajamos en su transformación a un formato de aventura gráfica.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="paso h-100">
+            <span>02</span>
+            <h3>Diseño visual</h3>
+            <p>Creamos los escenarios, los personajes y las imágenes para construir una atmósfera misteriosa que acompañe la narración.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="paso h-100">
+            <span>03</span>
+            <h3>Programación</h3>
+            <p>Utilizamos p5.js para desarrollar las pantallas, los textos, los sonidos y las decisiones interactivas.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--Las integrantes del trabajo-->
+  <section id="equipo" class="seccion">
+    <div class="container">
+
+      <div class="text-center encabezado-seccion">
+        <p class="etiqueta">QUIÉNES ESTAMOS DETRÁS</p>
+        <h2>El equipo</h2>
+        <div class="linea-dorada mx-auto"></div>
+
+        <p class="descripcion">Este proyecto fue realizado en conjunto por:</p>
+      </div>
+
+      <div class="row justify-content-center g-4 mt-4">
+
+        <div class="col-sm-8 col-md-5 col-lg-4">
+          <div class="tarjeta-integrante h-100">
+            <img src="img/ariadna.jpeg" alt="Foto de Ariadna Pedernera" class="foto-integrante">
+
+            <div class="contenido-integrante">
+              <span class="numero-personaje">INTEGRANTE 01</span>
+              <h3>Ariadna Pedernera</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-8 col-md-5 col-lg-4">
+          <div class="tarjeta-integrante h-100">
+            <img src="img/morena.jpeg" alt="Foto de Morena Ruiz" class="foto-integrante">
+
+            <div class="contenido-integrante">
+              <span class="numero-personaje">INTEGRANTE 02</span>
+              <h3>Morena Ruiz</h3>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--Botón para entrar la aventura grafica-->
+  <section id="aventura" class="seccion acceso-aventura">
+    <div class="container text-center">
+
+      <p class="etiqueta">EL RELATO CONTINÚA</p>
+      <h2>Entrá en la historia</h2>
+      <div class="linea-dorada mx-auto"></div>
+
+      <p class="descripcion">
+        Es tu turno de recorrer los escenarios,
+        tomar decisiones y descubrir cómo continúa
+        esta aventura gráfica.
+      </p>
+
+      <a href="./tpfinalparte1/index.html" class="btn btn-dorado btn-lg">
+        JUGAR LA AVENTURA
+      </a>
+
+    </div>
+  </section>
+
+  <!--Pie de página-->
+  <footer>
+    <p class="footer-titulo">CONTINUIDAD DE LOS PARQUES</p>
+
+    <span>Una experiencia interactiva basada en la obra de Julio Cortázar</span>
+
+    <p class="creditos">Ariadna Pedernera · Morena Ruiz</p>
+  </footer>
+
+  <!--Código de Bootstrap para que funcione el menú-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
